@@ -1,0 +1,17 @@
+BasedOnStyle: LLVM
+
+Language: Cpp
+
+UseTab: Always
+IndentWidth: 4
+TabWidth: 4
+
+IndentCaseLabels: True
+
+SeparateDefinitionBlocks: Always
+
+AccessModifierOffset: 0
+AllowShortBlocksOnASingleLine: Always
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+
+BreakBeforeBraces: Allman
