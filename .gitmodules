@@ -1,3 +1,6 @@
 [submodule "C_structures_box"]
 	path = C_structures_box
 	url = git@github.com:BOX268/C_structures_box.git
+[submodule "cglm"]
+	path = cglm
+	url = https://github.com/recp/cglm.git
