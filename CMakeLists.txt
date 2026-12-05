@@ -42,7 +42,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
 )
 
 add_subdirectory("${CMAKE_SOURCE_DIR}/test/" "${CMAKE_SOURCE_DIR}/build/test/")
-add_subdirectory("${CMAKE_SOURCE_DIR}/C_structures_box/")
+#add_subdirectory("${CMAKE_SOURCE_DIR}/C_structures_box/")
 
 target_link_libraries(${CMAKE_PROJECT_NAME} m)
 target_link_libraries(${CMAKE_PROJECT_NAME} csb)
